@@ -1,0 +1,27 @@
+{
+  "type": "answer",
+  "date": "2026-11-30",
+  "answers": "2026-11-28",
+  "title": "The fault came before the cry: impatience",
+  "phrase": {
+    "verse": 48,
+    "from": 8,
+    "to": 11,
+    "translit": "idh nādā wa-huwa makẓūm",
+    "meaning": "when he called out, choked with distress"
+  },
+  "points": [
+    {
+      "label": "What research comes close",
+      "text": "Al-Tabari cites **Qatada**: “do not hurry as he hurried, do not be angry as he was angry.” Ibn Kathir: Jonah **went off angry with his people**; only afterwards did he call out from the darkness. Ibn ʿAbbas and Mujahid gloss makẓūm as **“grieved”**.",
+      "who": "al-Tabari, Ibn Kathir on 68:48"
+    },
+    {
+      "label": "One possible reading",
+      "text": "The cry itself is answered: in 21:87–88 Jonah confesses “I was among the wrongdoers” and God saves him. So “when he called out” marks the moment, not the sin. The warning targets the **haste that came before**, and verse 49 shows **grace reaching even him**."
+    }
+  ],
+  "bottom_text": "The strongest counter-view: the verse ties the comparison to the moment “when he called out”, right after “be patient”, so it may warn against crying out in grief-choked complaint itself.",
+  "source_label": "al-Tabari on 68:48 (citing Qatada) · Ibn Kathir on 68:48",
+  "source_url": "https://quran.com/68:48/tafsirs/ar-tafsir-al-tabari"
+}
