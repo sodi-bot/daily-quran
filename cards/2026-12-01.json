@@ -1,0 +1,25 @@
+{
+  "type": "reading",
+  "date": "2026-12-01",
+  "plan": 19,
+  "verses": "87:6-9",
+  "title": "We will make you recite; you will not forget",
+  "translation": "We will make you recite, and you will not forget, except what God wills. He knows what is spoken aloud and what is hidden. We will ease you toward the easy way. So remind, if the reminder brings benefit.",
+  "root": {
+    "letters": "ن س ي",
+    "translit": "n-s-y",
+    "meaning": "to forget",
+    "verse": 6,
+    "index": 3,
+    "word_translit": "tansā",
+    "word_meaning": "you will forget"
+  },
+  "body": "Exegetes read **“except what God wills”** two ways: verses God made him forget because they were **abrogated** (cf. 2:106), or a verse slipping briefly from memory, as when **Ubayy ibn Kaʿb** took an omitted verse for abrogated. In John 14:26 the Spirit recalls Christ’s words; Luther: the Spirit teaches **nothing other than what Christ taught**.",
+  "bible": "John 14:26",
+  "relation": "echo",
+  "question": "Does “except what God wills” point to verses removed by abrogation, or to brief lapses of memory that were later restored?",
+  "question_type": "debate",
+  "source_label": "Maʿarif al-Qurʾan on 87:6-7 (citing al-Qurtubi) · Luther, Church Postil for Pentecost",
+  "source_url": "https://quran.com/87:6/tafsirs/en-tafsir-maarif-ul-quran",
+  "reading": "John Burton, The Sources of Islamic Law: Islamic Theories of Abrogation (1990)"
+}
