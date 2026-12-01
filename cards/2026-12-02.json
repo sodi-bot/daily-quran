@@ -1,0 +1,33 @@
+{
+  "type": "answer",
+  "date": "2026-12-02",
+  "answers": "2026-12-01",
+  "title": "Three readings of one exception",
+  "phrase": {
+    "verse": 7,
+    "from": 1,
+    "to": 4,
+    "translit": "illā mā shāʾa llāh",
+    "meaning": "except what God wills"
+  },
+  "points": [
+    {
+      "label": "Forgetting as abrogation",
+      "text": "God makes him forget a verse **by abrogating and lifting it**, as 2:106 says: “We abrogate a verse or cause it to be forgotten.” Al-Tabari prefers this as the **most apparent meaning**.",
+      "who": "al-Tabari; Maʿarif al-Qurʾan follows"
+    },
+    {
+      "label": "A lapse, then restored",
+      "text": "He might drop a verse for a moment and recall it. In a report cited by al-Qurtubi he skipped a verse in prayer; **Ubayy** thought it abrogated, and he answered: **“I forgot it.”** His forgetting is never total.",
+      "who": "unnamed exegetes in al-Qurtubi"
+    },
+    {
+      "label": "An exception never used",
+      "text": "God **willed him to forget nothing**; the exception only stresses that remembering rests on God’s will. Grammarians compare 11:107, “abiding there … except as your Lord wills.”",
+      "who": "al-Farrāʾ; Arabic grammarians in al-Tabari"
+    }
+  ],
+  "bottom_text": "No consensus. Al-Tabari prefers abrogation, as does Maʿarif al-Qurʾan, but the wording also fits a brief lapse or a purely emphatic exception. The verse alone does not decide.",
+  "source_label": "al-Tabari and al-Qurtubi on 87:7 · Ibn Kathir on 87:6-7",
+  "source_url": "https://quran.ksu.edu.sa/tafseer/ibn-tabary-qortobi-katheer/sura87-aya7.html"
+}
