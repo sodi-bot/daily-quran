@@ -1,0 +1,24 @@
+{
+  "type": "reading",
+  "date": "2026-12-03",
+  "plan": 20,
+  "title": "By the fig and the olive: humanity’s finest form",
+  "translation": "By the fig and the olive, by Mount Sinai, and by this secure city: We created the human being in the finest form, then reduced him to the lowest of the low, except those who believe and do good deeds; theirs is an unending reward. What then makes you deny the Judgement? Is God not the wisest of judges?",
+  "root": {
+    "letters": "ق و م",
+    "translit": "q-w-m",
+    "meaning": "to stand, set upright",
+    "verse": 4,
+    "index": 6,
+    "word_translit": "taqwīm",
+    "word_meaning": "form, upright stature"
+  },
+  "body": "Ibn Kathir reports a reading of the oaths as **three sacred places**: fig and olive for Jerusalem (Jesus), Sinai (Moses), the secure city Mecca (Muhammad); Mujahid read plain fruits. Genesis 1:27 likewise makes humans God’s image; Luther held that image **lost in the Fall**, its full restoration awaited **in faith until the last day**.",
+  "bible": "Genesis 1:27",
+  "relation": "echo",
+  "question": "Is “the lowest of the low” the frailty of old age or the Fire? Which fits the exception for believers?",
+  "question_type": "debate",
+  "source_label": "Ibn Kathir on 95:1-5 · Luther, Lectures on Genesis (LW 1), via Mattox",
+  "source_url": "https://quran.com/95:2/tafsirs/en-tafisr-ibn-kathir",
+  "reading": "Angelika Neuwirth, “Images and Metaphors in the Introductory Sections of the Makkan Suras”, in Approaches to the Qurʾan (1993)"
+}
