@@ -1,0 +1,33 @@
+{
+  "type": "answer",
+  "date": "2026-12-04",
+  "answers": "2026-12-03",
+  "title": "Fire or old age: the exception decides",
+  "phrase": {
+    "verse": 5,
+    "from": 2,
+    "to": 4,
+    "translit": "radadnāhu asfala sāfilīn",
+    "meaning": "We reduced him to the lowest of the low"
+  },
+  "points": [
+    {
+      "label": "The Fire",
+      "text": "The fall is **to Hell**. The exception then fits cleanly: believers who do good are spared. Ibn Kathir prefers this, noting that **believers grow senile too**, so excepting them from old age “would not be correct.”",
+      "who": "Mujahid, Abu al-ʿAliya, al-Hasan; Ibn Kathir"
+    },
+    {
+      "label": "Decrepit old age",
+      "text": "The fall is **the frailty of extreme age**. Believers are not spared aging, but their **reward does not stop**: a hadith in al-Bukhari says deeds done in health keep being written when illness prevents them.",
+      "who": "Ibn ʿAbbas, ʿIkrima; al-Tabari prefers it"
+    },
+    {
+      "label": "A moral fall",
+      "text": "Some read it as those who **waste their God-given nature** on mere pleasure, sinking below their “finest form.” Believers keep that form, even if body and mind decline.",
+      "who": "commentators cited in Maʿarif al-Qurʾan"
+    }
+  ],
+  "bottom_text": "No consensus. The Fire view fits the exception most simply; the old-age view needs the exception to mean an unbroken reward. Both have early authorities behind them.",
+  "source_label": "Ibn Kathir on 95:4-6 · Maʿarif al-Qurʾan on 95:6",
+  "source_url": "https://quran.com/95:5/tafsirs/en-tafisr-ibn-kathir"
+}
