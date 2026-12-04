@@ -1,0 +1,24 @@
+{
+  "type": "reading",
+  "date": "2026-12-05",
+  "plan": 21,
+  "title": "By time: everyone is at a loss, except",
+  "translation": "By the passing age! The human being is surely at a loss, except those who believe and do good deeds, and urge one another to the truth, and urge one another to patience.",
+  "root": {
+    "letters": "ح ق ق",
+    "translit": "ḥ-q-q",
+    "meaning": "to be true, due",
+    "verse": 3,
+    "index": 7,
+    "word_translit": "bi-l-ḥaqq",
+    "word_meaning": "to the truth"
+  },
+  "body": "Charles Torrey (1892) noted the Qur’an’s **trade vocabulary**: khusr is a merchant’s word for **loss**, set against profit and reward. Here the only way out of the loss is faith, good deeds and mutual urging. Galatians 5:6 also joins faith to works; the Augsburg Confession (VI) says faith **must bring forth good fruits**, yet not to merit justification.",
+  "bible": "Galatians 5:6",
+  "relation": "echo",
+  "question": "The surah ends with people urging one another, not believing alone. What might it mean that escaping loss is a shared task?",
+  "question_type": "open",
+  "source_label": "Torrey (1892), via Tuncer, Religions (2023) · Augsburg Confession VI",
+  "source_url": "https://www.mdpi.com/2077-1444/14/8/1055",
+  "reading": "Charles C. Torrey, The Commercial-Theological Terms in the Koran (1892)"
+}
