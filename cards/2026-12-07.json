@@ -1,0 +1,27 @@
+{
+  "type": "answer",
+  "date": "2026-12-07",
+  "answers": "2026-12-05",
+  "title": "A way out of loss, walked together",
+  "phrase": {
+    "verse": 3,
+    "from": 6,
+    "to": 9,
+    "translit": "wa-tawāṣaw bi-l-ḥaqqi wa-tawāṣaw bi-l-ṣabr",
+    "meaning": "and urge one another to truth and to patience"
+  },
+  "points": [
+    {
+      "label": "What research comes close",
+      "text": "Modern commentators read this line as a picture of a society. **Sayyid Qutb** calls it “a communal responsibility rather than an individual one”; **Maududi** says believers must not live “as isolated individuals” but keep one another from decay.",
+      "who": "Qutb, In the Shade of the Qur’an; Maududi, Tafhim"
+    },
+    {
+      "label": "One possible reading",
+      "text": "**Tawāṣaw** is a reciprocal verb form: each person both **gives and receives** counsel, so no one is only the teacher. Truth and patience need urging, as if they slip when held alone. The way out of loss runs **through others**."
+    }
+  ],
+  "bottom_text": "Faith and good deeds, the first conditions, are individual, and each soul bears its own burden (6:164). Urging others may be the fruit of escaping loss, not a shared route out.",
+  "source_label": "Qutb, In the Shade of the Qur’an, 103 · Maududi, Tafhim, 103:3",
+  "source_url": "https://www.iium.edu.my/deed/quran/in_the_shade_of_quran/s103.html"
+}
