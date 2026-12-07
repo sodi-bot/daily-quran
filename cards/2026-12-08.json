@@ -1,0 +1,25 @@
+{
+  "type": "reading",
+  "date": "2026-12-08",
+  "plan": 22,
+  "verses": "85:4-8",
+  "title": "The people of the ditch and the fiery furnace",
+  "translation": "Slain were the people of the ditch, the fire full of fuel, when they sat over it, witnessing what they were doing to the believers. They held nothing against them except that they believed in God, the Mighty, the Praiseworthy.",
+  "root": {
+    "letters": "ش ه د",
+    "translit": "sh-h-d",
+    "meaning": "to witness",
+    "verse": 7,
+    "index": 6,
+    "word_translit": "shuhūd",
+    "word_meaning": "witnesses, onlookers"
+  },
+  "body": "Most exegetes link the **People of the Ditch** to Christians burned at Najran by the Himyarite king Dhū Nuwās in the 520s. Adam Silverstein (2019) argues for **Daniel 3**, where the flames kill the executioners and the faithful survive. Luther kept Daniel 3 as Scripture but put its furnace prayer and song among his **Apocrypha**: “useful and good to read”.",
+  "bible": "Daniel 3:22",
+  "relation": "echo",
+  "question": "Are the People of the Ditch the martyrs of Najran, or is the Qur’an recalling Daniel’s furnace, where the persecutors burn?",
+  "question_type": "debate",
+  "source_label": "Silverstein, Der Islam 96 (2019) · Luther Bible 1534, Apocrypha",
+  "source_url": "https://almuslih.org/wp-content/uploads/2024/10/Silverstein-A-Who-are-the-A%E1%B9%A3%E1%B8%A5ab-al-Ukhdud.pdf",
+  "reading": "Adam Silverstein, “Who are the Aṣḥāb al-Ukhdūd? Q 85:4–10 in Near Eastern Context”, Der Islam 96 (2019)"
+}
