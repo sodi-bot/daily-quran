@@ -1,0 +1,33 @@
+{
+  "type": "answer",
+  "date": "2026-12-09",
+  "answers": "2026-12-08",
+  "title": "Najran, hellfire or Daniel’s furnace: still debated",
+  "phrase": {
+    "verse": 4,
+    "from": 1,
+    "to": 3,
+    "translit": "qutila aṣḥābu l-ukhdūd",
+    "meaning": "slain (or cursed) be the people of the ditch"
+  },
+  "points": [
+    {
+      "label": "The martyrs of Najran",
+      "text": "Most Muslim exegetes link the verses to Christians burned by the Himyarite king **Dhū Nuwās** in the 520s. But the Syriac **Book of the Himyarites** knows no pit, and David Cook finds the tafsir stories barely resemble the martyr accounts.",
+      "who": "Most tafsir; doubted by Horovitz, David Cook"
+    },
+    {
+      "label": "Hellfire for the persecutors",
+      "text": "Read **qutila** as a curse, “damned be”, and the fiery ditch becomes **hell**, where the persecutors will burn. Paret noted that nār and waqūd pair elsewhere for hellfire. Reference works such as the Encyclopaedia of Islam now favour this.",
+      "who": "Horovitz, Philonenko, Paret"
+    },
+    {
+      "label": "Daniel’s furnace",
+      "text": "Following **Geiger**, Silverstein points to Daniel 3, where the flames kill the men who threw the three in (3:22). “Fire full of fuel” echoes the “burning fiery furnace”, and a Christian Arabic Daniel renders the furnace as **ukhdūd**.",
+      "who": "Geiger (1833), Loth (1881), Silverstein (2019)"
+    }
+  ],
+  "bottom_text": "No consensus. Najran remains the traditional view; reference works lean to hellfire. Silverstein joins the last two: a warning of hell told through Daniel’s furnace story.",
+  "source_label": "Silverstein, “Who are the Aṣḥāb al-Ukhdūd?”, Der Islam 96 (2019)",
+  "source_url": "https://almuslih.org/wp-content/uploads/2024/10/Silverstein-A-Who-are-the-A%E1%B9%A3%E1%B8%A5ab-al-Ukhdud.pdf"
+}
