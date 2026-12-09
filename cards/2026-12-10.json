@@ -1,0 +1,25 @@
+{
+  "type": "reading",
+  "date": "2026-12-10",
+  "plan": 23,
+  "verses": "73:1-5",
+  "title": "Rise at night and recite slowly",
+  "translation": "O you wrapped in your cloak, stand through the night, all but a little: half of it, or a little less, or a little more, and recite the Qur’an in slow, measured tones. We are about to cast upon you a heavy word.",
+  "root": {
+    "letters": "ل ي ل",
+    "translit": "l-y-l",
+    "meaning": "night",
+    "verse": 2,
+    "index": 2,
+    "word_translit": "al-layl",
+    "word_meaning": "the night"
+  },
+  "body": "Nöldeke placed Surah 73 among the earliest, but judged verses 10–11 and the long **final verse 20**, which eases this vigil, later additions; it breaks the rhyme and mentions fighting, so many date it to Medina. Psalm 119 also keeps **night watches** over the word. From that psalm Luther drew his **meditatio**: repeating the words aloud, again and again.",
+  "bible": "Psalm 119:147-148",
+  "relation": "echo",
+  "question": "Verse 5 calls the coming message a “heavy word”. Why might revelation be described by its weight rather than by its light?",
+  "question_type": "open",
+  "source_label": "Nöldeke on Surah 73 · Luther, Wittenberg Preface (1539)",
+  "source_url": "https://en.wikipedia.org/wiki/Al-Muzzammil",
+  "reading": "Nicolai Sinai, The Qur'an: A Historical-Critical Introduction (2017)"
+}
