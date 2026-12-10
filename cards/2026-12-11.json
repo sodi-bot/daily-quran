@@ -1,0 +1,27 @@
+{
+  "type": "answer",
+  "date": "2026-12-11",
+  "answers": "2026-12-10",
+  "title": "A word to be carried, not only seen",
+  "phrase": {
+    "verse": 5,
+    "from": 4,
+    "to": 5,
+    "translit": "qawlan thaqīlan",
+    "meaning": "a heavy word"
+  },
+  "points": [
+    {
+      "label": "What research comes close",
+      "text": "Ibn Kathir collects three readings: heavy in its **duties** (al-Hasan, Qatada); heavy to **receive**, as when Aisha saw sweat on the Prophet’s brow on a very cold day; and heavy in the **scales** at Judgement. Al-Tabari held it heavy both ways.",
+      "who": "Ibn Kathir and al-Tabari on 73:5"
+    },
+    {
+      "label": "One possible reading",
+      "text": "Light lets you see; weight must be **carried**. The verse sits between the order to stand through the night and the claim that night rising is “firmer” (73:6). The vigil reads like **training in strength** for a word that must be borne."
+    }
+  ],
+  "bottom_text": "The Qur’an also calls itself “a clear light” (4:174) and “made easy to remember” (54:17). The weight may describe only the Prophet’s experience of receiving it.",
+  "source_label": "Tafsir Ibn Kathir on 73:5 (quran.com)",
+  "source_url": "https://quran.com/73:5/tafsirs/en-tafisr-ibn-kathir"
+}
