@@ -1,0 +1,106 @@
+name: Write daily card
+
+# Every morning Claude (via the Anthropic API) writes today's card following
+# CARD_SPEC.md; this workflow then renders it, sends it to Telegram and commits it.
+# Needs repo secrets: ANTHROPIC_API_KEY, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
+# Optional repo variable CLAUDE_MODEL (default below).
+
+on:
+  schedule:
+    - cron: "45 23 * * *"   # 06:45 Asia/Jakarta
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Write and render only; don't send or commit"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: write-card
+  cancel-in-progress: false
+
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Today's date (Jakarta)
+        id: day
+        run: |
+          d=$(TZ=Asia/Jakarta date +%F)
+          echo "date=$d" >> "$GITHUB_OUTPUT"
+          echo "weekday=$(TZ=Asia/Jakarta date +%A)" >> "$GITHUB_OUTPUT"
+          if [ -f "cards/$d.json" ]; then echo "exists=true" >> "$GITHUB_OUTPUT"; else echo "exists=false" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/setup-python@v5
+        if: steps.day.outputs.exists == 'false'
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        if: steps.day.outputs.exists == 'false'
+        with:
+          node-version: "20"
+
+      - name: Install tools
+        if: steps.day.outputs.exists == 'false'
+        run: |
+          pip install playwright==1.49.1
+          python -m playwright install --with-deps chromium
+          npm install -g @anthropic-ai/claude-code
+
+      - name: Claude writes the card
+        if: steps.day.outputs.exists == 'false'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DAY: ${{ steps.day.outputs.date }}
+          WEEKDAY: ${{ steps.day.outputs.weekday }}
+          MODEL: ${{ vars.CLAUDE_MODEL || 'claude-opus-5-5' }}
+        run: |
+          claude -p --model "$MODEL" --max-turns 80 \
+            --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch" \
+            "Today is $WEEKDAY $DAY (Asia/Jakarta). Write today's Daily Qur'an card in this repository.
+          1. Read CARD_SPEC.md and the model cards in examples/, and follow the spec exactly.
+          2. Decide today's card type as the spec says (Sunday: recap; otherwise answer the latest reading if it has no answer yet, else the next reading). Use python3 scripts/passage.py as the spec says.
+          3. Verify every scholarly and Lutheran claim with WebSearch/WebFetch before using it, and open source_url to confirm it supports the main point. If something can't be verified, change it. Describe traditions fairly; never judge which scripture is right.
+          4. Write cards/$DAY.json, render it with: python3 scripts/render.py cards/$DAY.json /tmp/card.png and look at /tmp/card.png with the Read tool. Fix and re-render until it is clean.
+          5. Do NOT commit, push, or send anything; this workflow does that afterwards.
+          Finish with one line: card type, reading number, surah and verses, and title."
+
+      - name: Render and send
+        if: steps.day.outputs.exists == 'false'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DAY: ${{ steps.day.outputs.date }}
+        run: |
+          f="cards/$DAY.json"
+          test -f "$f" || { echo "Claude did not write $f"; exit 1; }
+          python scripts/render.py "$f" "cards/$DAY.png"
+          if [ "${{ inputs.dry_run }}" != "true" ]; then
+            python scripts/send.py "$f" "cards/$DAY.png"
+          fi
+
+      - name: Commit the card
+        if: steps.day.outputs.exists == 'false' && inputs.dry_run != true
+        env:
+          DAY: ${{ steps.day.outputs.date }}
+        run: |
+          git config user.name "daily-quran-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "cards/$DAY.json"
+          git commit -m "Card $DAY"
+          git pull --rebase -q
+          git push
+
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.day.outputs.exists == 'false'
+        with:
+          name: card-${{ steps.day.outputs.date }}
+          path: cards/*.png
+          if-no-files-found: ignore
